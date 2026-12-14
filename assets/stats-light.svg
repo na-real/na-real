@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 272" width="1200" height="272" role="img" aria-label="GitHub engineering telemetry for na-real">
+  <defs>
+    <linearGradient id="stats-bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <clipPath id="bar-clip-light">
+      <rect x="0" y="0" width="532" height="12" rx="6"/>
+    </clipPath>
+    <style>
+      .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="272" rx="16" fill="url(#stats-bg-light)" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <!-- Left Panel: Engineering Telemetry -->
+  <g transform="translate(20, 18)">
+    <rect width="560" height="236" rx="12" fill="#FFFFFF" fill-opacity="0.55" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="24" y="34" class="sans" font-size="16" font-weight="700" fill="#0F172A">GitHub Engineering Telemetry</text>
+    <text x="536" y="34" text-anchor="end" class="mono" font-size="11.5" fill="#4F46E5">@na-real</text>
+    <g transform="translate(24, 66)"><rect width="240" height="62" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/><rect x="0" y="12" width="3.5" height="38" rx="1.75" fill="#4F46E5"/><text x="16" y="25" class="mono" font-size="11" fill="#64748B">PUBLIC REPOS</text><text x="16" y="49" class="sans" font-size="22" font-weight="800" fill="#0F172A">6</text></g><g transform="translate(280, 66)"><rect width="240" height="62" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/><rect x="0" y="12" width="3.5" height="38" rx="1.75" fill="#0284C7"/><text x="16" y="25" class="mono" font-size="11" fill="#64748B">ORIGINAL BUILDS</text><text x="16" y="49" class="sans" font-size="22" font-weight="800" fill="#0F172A">3</text></g><g transform="translate(24, 140)"><rect width="240" height="62" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/><rect x="0" y="12" width="3.5" height="38" rx="1.75" fill="#059669"/><text x="16" y="25" class="mono" font-size="11" fill="#64748B">OSS FORKS</text><text x="16" y="49" class="sans" font-size="22" font-weight="800" fill="#0F172A">3</text></g><g transform="translate(280, 140)"><rect width="240" height="62" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/><rect x="0" y="12" width="3.5" height="38" rx="1.75" fill="#D97706"/><text x="16" y="25" class="mono" font-size="11" fill="#64748B">LIVE APPS</text><text x="16" y="49" class="sans" font-size="22" font-weight="800" fill="#0F172A">2</text></g>
+    <text x="24" y="220" class="mono" font-size="11" fill="#64748B">Synced 2026-12-14 23:11 UTC • Followers: 1 • Stars: 0</text>
+  </g>
+
+  <!-- Right Panel: Language Footprint -->
+  <g transform="translate(600, 18)">
+    <rect width="580" height="236" rx="12" fill="#FFFFFF" fill-opacity="0.55" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="24" y="34" class="sans" font-size="16" font-weight="700" fill="#0F172A">Language Footprint</text>
+    <text x="556" y="34" text-anchor="end" class="mono" font-size="11.5" fill="#64748B">Original Repositories</text>
+
+    <g transform="translate(24, 62)">
+      <rect width="532" height="12" rx="6" fill="#E2E8F0"/>
+      <g clip-path="url(#bar-clip-light)">
+        <rect x="0.00" y="0" width="291.00" height="12" fill="#3572A5"/><rect x="291.00" y="0" width="99.48" height="12" fill="#E34C26"/><rect x="390.49" y="0" width="88.31" height="12" fill="#F1E05A"/><rect x="478.80" y="0" width="53.20" height="12" fill="#663399"/>
+      </g>
+    </g>
+
+    <g transform="translate(24, 104)"><circle cx="6" cy="6" r="5" fill="#3572A5"/><text x="20" y="10" class="sans" font-size="13" font-weight="600" fill="#334155">Python</text><text x="532" y="10" text-anchor="end" class="mono" font-size="12.5" font-weight="600" fill="#64748B">54.7%</text></g><g transform="translate(24, 132)"><circle cx="6" cy="6" r="5" fill="#E34C26"/><text x="20" y="10" class="sans" font-size="13" font-weight="600" fill="#334155">HTML</text><text x="532" y="10" text-anchor="end" class="mono" font-size="12.5" font-weight="600" fill="#64748B">18.7%</text></g><g transform="translate(24, 160)"><circle cx="6" cy="6" r="5" fill="#F1E05A"/><text x="20" y="10" class="sans" font-size="13" font-weight="600" fill="#334155">JavaScript</text><text x="532" y="10" text-anchor="end" class="mono" font-size="12.5" font-weight="600" fill="#64748B">16.6%</text></g><g transform="translate(24, 188)"><circle cx="6" cy="6" r="5" fill="#663399"/><text x="20" y="10" class="sans" font-size="13" font-weight="600" fill="#334155">CSS</text><text x="532" y="10" text-anchor="end" class="mono" font-size="12.5" font-weight="600" fill="#64748B">10.0%</text></g>
+  </g>
+</svg>
