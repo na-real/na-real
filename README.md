@@ -125,9 +125,9 @@ I'm **Vandita Mamgain** (`@na-real`), a BTech Computer Science student focused o
 <!-- PROJECTS:START -->
 | Repository | Type | Primary Stack | Live / Reference | Last Updated |
 | :--- | :---: | :---: | :---: | :---: |
-| [**nexora**](https://github.com/na-real/nexora) | `Original` | `Python` | [Live Demo](https://nexora-shimmering-voice-4094.fly.dev/) | `2026-12-14` |
-| [**flight-price-tracker**](https://github.com/na-real/flight-price-tracker) | `Original` | `Python` | [Live Demo](https://flight-price-tracker-30xk.onrender.com) | `2026-10-17` |
-| [**na-real**](https://github.com/na-real/na-real) | `Original` | `Markdown` | — | `2026-10-07` |
+| [**nexora**](https://github.com/na-real/nexora) | `Original` | `Python` | [Live Demo](https://nexora-shimmering-voice-4094.fly.dev/) | `2026-12-15` |
+| [**flight-price-tracker**](https://github.com/na-real/flight-price-tracker) | `Original` | `Python` | [Live Demo](https://flight-price-tracker-30xk.onrender.com) | `2026-12-15` |
+| [**na-real**](https://github.com/na-real/na-real) | `Original` | `Python` | — | `2026-12-14` |
 | [**pre-commit-hooks-safety**](https://github.com/na-real/pre-commit-hooks-safety) | `OSS Fork` | `—` | — | `2026-12-12` |
 | [**sysguard**](https://github.com/na-real/sysguard) | `OSS Fork` | `—` | — | `2026-12-11` |
 | [**first-contributions**](https://github.com/na-real/first-contributions) | `OSS Fork` | `—` | [Live Demo](https://firstcontributions.github.io) | `2026-12-11` |
@@ -138,12 +138,12 @@ I'm **Vandita Mamgain** (`@na-real`), a BTech Computer Science student focused o
 ## ⚡ Recent GitHub Activity
 
 <!-- ACTIVITY:START -->
-- `2026-12-12` — Opened a pull request on [Lucas-C/pre-commit-hooks-safety](https://github.com/Lucas-C/pre-commit-hooks-safety)
-- `2026-12-12` — Forked [Lucas-C/pre-commit-hooks-safety](https://github.com/Lucas-C/pre-commit-hooks-safety) for open-source contribution
-- `2026-12-11` — Created branch in [na-real/first-contributions](https://github.com/na-real/first-contributions)
-- `2026-12-11` — Forked [lumen482/sysguard](https://github.com/lumen482/sysguard) for open-source contribution
-- `2026-12-11` — Opened a pull request on [na-real/first-contributions](https://github.com/na-real/first-contributions)
-- `2026-12-11` — Forked [firstcontributions/first-contributions](https://github.com/firstcontributions/first-contributions) for open-source contribution
+- `2026-12-14` — Pushed **1 commit** to [na-real/nexora](https://github.com/na-real/nexora)
+- `2026-12-14` — Pushed **1 commit** to [na-real/na-real](https://github.com/na-real/na-real)
+- `2026-12-14` — Pushed **1 commit** to [na-real/nexora](https://github.com/na-real/nexora)
+- `2026-12-14` — Pushed **1 commit** to [na-real/nexora](https://github.com/na-real/nexora)
+- `2026-12-14` — Pushed **1 commit** to [na-real/nexora](https://github.com/na-real/nexora)
+- `2026-12-14` — Created branch in [na-real/nexora](https://github.com/na-real/nexora)
 <!-- ACTIVITY:END -->
 
 ---
