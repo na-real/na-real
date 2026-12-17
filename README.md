@@ -125,7 +125,7 @@ I'm **Vandita Mamgain** (`@na-real`), a BTech Computer Science student focused o
 <!-- PROJECTS:START -->
 | Repository | Type | Primary Stack | Live / Reference | Last Updated |
 | :--- | :---: | :---: | :---: | :---: |
-| [**na-real**](https://github.com/na-real/na-real) | `Original` | `Python` | — | `2026-12-16` |
+| [**na-real**](https://github.com/na-real/na-real) | `Original` | `Python` | — | `2026-12-17` |
 | [**nexora**](https://github.com/na-real/nexora) | `Original` | `Python` | [Live Demo](https://nexora-shimmering-voice-4094.fly.dev/) | `2026-12-15` |
 | [**flight-price-tracker**](https://github.com/na-real/flight-price-tracker) | `Original` | `Python` | [Live Demo](https://flight-price-tracker-30xk.onrender.com) | `2026-12-15` |
 | [**pre-commit-hooks-safety**](https://github.com/na-real/pre-commit-hooks-safety) | `OSS Fork` | `—` | — | `2026-12-12` |
