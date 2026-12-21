@@ -82,17 +82,17 @@
 
   <!-- Bottom Highlight Tags -->
   <g transform="translate(44, 254)">
-    <rect x="0" y="0" width="138" height="30" rx="8" fill="#1E1B4B" stroke="#4338CA" stroke-opacity="0.65"/>
-    <text x="14" y="19" class="mono" font-size="12" font-weight="600" fill="#C7D2FE">AI &amp; LLM Apps</text>
+    <rect x="0" y="0" width="134" height="30" rx="8" fill="#1E1B4B" stroke="#4338CA" stroke-opacity="0.65"/>
+    <text x="14" y="19" class="mono" font-size="11.5" font-weight="600" fill="#C7D2FE">AI &amp; LLM Apps</text>
 
-    <rect x="148" y="0" width="152" height="30" rx="8" fill="#083344" stroke="#0E7490" stroke-opacity="0.65"/>
-    <text x="162" y="19" class="mono" font-size="12" font-weight="600" fill="#A5F3FC">Python · Flask</text>
+    <rect x="144" y="0" width="144" height="30" rx="8" fill="#083344" stroke="#0E7490" stroke-opacity="0.65"/>
+    <text x="158" y="19" class="mono" font-size="11.5" font-weight="600" fill="#A5F3FC">Python · Flask</text>
 
-    <rect x="310" y="0" width="166" height="30" rx="8" fill="#172554" stroke="#1D4ED8" stroke-opacity="0.55"/>
-    <text x="324" y="19" class="mono" font-size="12" font-weight="600" fill="#BFDBFE">PostgreSQL · Cloud</text>
+    <rect x="298" y="0" width="166" height="30" rx="8" fill="#172554" stroke="#1D4ED8" stroke-opacity="0.55"/>
+    <text x="312" y="19" class="mono" font-size="11.5" font-weight="600" fill="#BFDBFE">TS · React · Three.js</text>
 
-    <rect x="486" y="0" width="142" height="30" rx="8" fill="#1E293B" stroke="#475569" stroke-opacity="0.65"/>
-    <text x="500" y="19" class="mono" font-size="12" font-weight="600" fill="#E2E8F0">CI/CD · Security</text>
+    <rect x="474" y="0" width="188" height="30" rx="8" fill="#1E293B" stroke="#475569" stroke-opacity="0.65"/>
+    <text x="488" y="19" class="mono" font-size="11.5" font-weight="600" fill="#E2E8F0">Postgres · DevSecOps</text>
   </g>
 
   <!-- Right Side Terminal Card -->
@@ -110,17 +110,17 @@
     <text x="36" y="85" class="mono" font-size="12.5">
       <tspan fill="#7DD3FC">"role"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#A7F3D0">"BTech CS &amp; Full-Stack Builder"</tspan><tspan fill="#64748B">,</tspan>
     </text>
-    <text x="36" y="109" class="mono" font-size="12.5">
-      <tspan fill="#7DD3FC">"flagships"</tspan><tspan fill="#64748B">: [</tspan><tspan fill="#FDE68A">"NEXORA"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#FDE68A">"SkyTracker"</tspan><tspan fill="#64748B">],</tspan>
+    <text x="36" y="109" class="mono" font-size="11.5">
+      <tspan fill="#7DD3FC">"flagships"</tspan><tspan fill="#64748B">: [</tspan><tspan fill="#FDE68A">"Caliber"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#FDE68A">"NEXORA"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#FDE68A">"SkyTracker"</tspan><tspan fill="#64748B">],</tspan>
     </text>
     <text x="36" y="133" class="mono" font-size="12.5">
       <tspan fill="#7DD3FC">"principles"</tspan><tspan fill="#64748B">: [</tspan>
     </text>
-    <text x="54" y="155" class="mono" font-size="12" fill="#C4B5FD">"Approval-first AI (zero fabrication)",</text>
-    <text x="54" y="177" class="mono" font-size="12" fill="#C4B5FD">"Defense-in-depth security &amp; tests"</text>
+    <text x="54" y="155" class="mono" font-size="11.5" fill="#C4B5FD">"Approval-first AI &amp; statistical rigor",</text>
+    <text x="54" y="177" class="mono" font-size="11.5" fill="#C4B5FD">"Defense-in-depth security &amp; DevSecOps"</text>
     <text x="36" y="199" class="mono" font-size="12.5" fill="#64748B">],</text>
-    <text x="36" y="221" class="mono" font-size="12.5">
-      <tspan fill="#7DD3FC">"learning"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#FCA5A5">"TypeScript · Next.js · DevOps"</tspan>
+    <text x="36" y="221" class="mono" font-size="11.5">
+      <tspan fill="#7DD3FC">"stack"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#FCA5A5">"Python · TypeScript · Postgres · CI"</tspan>
     </text>
     <text x="20" y="236" class="mono" font-size="12.5" fill="#64748B">}</text>
   </g>

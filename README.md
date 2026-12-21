@@ -12,6 +12,9 @@
 <a href="https://github.com/na-real?tab=repositories">
   <img src="https://img.shields.io/badge/Repositories-GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories" />
 </a>
+<a href="https://github.com/na-real/Caliber">
+  <img src="https://img.shields.io/badge/Featured-Caliber_3D-1D4ED8?style=for-the-badge&logo=typescript&logoColor=white" alt="Caliber Workbench" />
+</a>
 <a href="https://nexora-shimmering-voice-4094.fly.dev/">
   <img src="https://img.shields.io/badge/Live_App-NEXORA-4F46E5?style=for-the-badge&logo=openai&logoColor=white" alt="NEXORA Live App" />
 </a>
@@ -28,17 +31,37 @@
 
 ## 👋 About Me
 
-I'm **Vandita Mamgain** (`@na-real`), a BTech Computer Science student focused on building **production-deployed web applications, human-in-the-loop AI systems, and automated cloud pipelines**.
+I'm **Vandita Mamgain** (`@na-real`), a BTech Computer Science student focused on building **production-deployed web platforms, human-in-the-loop AI systems, and data-intensive analytics engineering**.
 
-- 🧠 **Engineering Philosophy:** Build systems with a verified source of truth, defense-in-depth security, deterministic fallbacks, and automated tests.
-- 🚀 **What I Ship:** Full-stack Flask & JavaScript platforms deployed with PostgreSQL, background cron jobs, and CI/CD workflows.
-- 🌱 **Currently Exploring:** TypeScript, Next.js, Cloud Architecture, DevOps, and AI Agent Reliability.
+- 🧠 **Engineering Philosophy:** Build systems with a verified source of truth, defense-in-depth security, deterministic fallbacks, and automated CI gates.
+- 🚀 **What I Ship:** Full-stack **Python (Flask)** and **TypeScript (React · Three.js)** applications backed by PostgreSQL, statistical pipelines, background cron jobs, and security-hardened CI/CD workflows.
+- 🌱 **Currently Exploring:** Distributed Systems, Cloud Architecture, PostgreSQL Row-Level Security (RLS), and AI Agent Reliability.
 
 ---
 
 ## 🚀 Flagship Shipped Projects
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>📊 Caliber — Marketing, Payments &amp; A/B Experimentation Workbench</h3>
+      <p>
+        <em>Rigorous Experimentation, Payment Intelligence &amp; 3D Visual Analytics.</em><br />
+        An end-to-end fintech analytics platform uniting a <strong>SciPy statistical inference engine</strong>, an interactive <strong>3D Three.js</strong> workbench, <strong>20 analytical SQL queries</strong> (SQLite + PostgreSQL 16 DDL/RLS), a hardened <strong>Flask REST API</strong>, and automated weekly executive digests.
+      </p>
+      <ul>
+        <li><strong>Statistical &amp; Payment Rigor:</strong> Two-proportion z-tests, Wilson score 95% CIs, Welch's t-tests, Benjamini-Hochberg FDR, Sample Ratio Mismatch (SRM) &amp; Simpson's Paradox audits, plus transaction-level payment retry &amp; failure recovery analytics.</li>
+        <li><strong>Interactive 3D Workbench &amp; BI:</strong> React + TypeScript + Three.js architectural stage (Experiment Towers, 3D Conversion Funnel, Lift Terrain), live SQL Explorer, Power Lab, Budget Simulator, and Tableau/Power BI star-schema exports.</li>
+        <li><strong>DevSecOps &amp; Database Security:</strong> Security regression suite, PostgreSQL 16 multi-tenant RLS integration tests, and automated CI gates running <strong>CodeQL, Semgrep, Gitleaks, Trivy, <code>pip-audit</code>, and <code>npm audit</code></strong>.</li>
+      </ul>
+      <p>
+        <code>TypeScript</code> · <code>React</code> · <code>Three.js</code> · <code>Python</code> · <code>SciPy</code> · <code>Flask</code> · <code>PostgreSQL 16</code> · <code>DevSecOps CI</code>
+      </p>
+      <p>
+        <a href="https://github.com/na-real/Caliber">📂 <strong>Source Code &amp; Architecture</strong></a>
+      </p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🧠 NEXORA — AI Career Intelligence Platform</h3>
@@ -88,19 +111,20 @@ I'm **Vandita Mamgain** (`@na-real`), a BTech Computer Science student focused o
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,cpp,java,js,ts,html,css,flask,postgres,supabase,nextjs,git,github,githubactions,vscode&perline=8&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,cpp,java,js,ts,html,css,flask,postgres,supabase,nextjs,git,github,githubactions,vscode&perline=8&theme=light" />
-  <img alt="Tech Stack Icons" src="https://skillicons.dev/icons?i=py,cpp,java,js,ts,html,css,flask,postgres,supabase,nextjs,git,github,githubactions,vscode&perline=8&theme=dark" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,cpp,java,html,css,react,nextjs,tailwind,vite,threejs,flask,postgres,sqlite,supabase,docker,git,github,githubactions,vscode&perline=7&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,js,cpp,java,html,css,react,nextjs,tailwind,vite,threejs,flask,postgres,sqlite,supabase,docker,git,github,githubactions,vscode&perline=7&theme=light" />
+  <img alt="Tech Stack Icons" src="https://skillicons.dev/icons?i=py,ts,js,cpp,java,html,css,react,nextjs,tailwind,vite,threejs,flask,postgres,sqlite,supabase,docker,git,github,githubactions,vscode&perline=7&theme=dark" />
 </picture>
 
 </div>
 
 | Domain | Technologies & Practices |
 | :--- | :--- |
-| **Languages** | `Python`, `C++`, `Java`, `JavaScript`, `TypeScript` *(learning)*, `SQL` |
-| **Web, AI & Backend** | `Flask`, `SQLAlchemy`, `Gunicorn`, `OpenAI SDK`, `REST APIs`, `HTML5 / CSS3`, `WebGL`, `Next.js` *(learning)* |
-| **Databases & Cloud** | `PostgreSQL`, `SQLite`, `Supabase`, `Fly.io`, `Render`, `Render Cron Jobs` |
-| **Security & Quality** | `Argon2id`, `CSRF Protection`, `Rate Limiting`, `pytest`, `GitHub Actions CI` |
+| **Languages** | `Python`, `TypeScript`, `JavaScript`, `SQL`, `C++`, `Java` |
+| **Frontend & 3D** | `React`, `Vite`, `Three.js`, `WebGL`, `Tailwind CSS`, `HTML5 / CSS3`, `Next.js` *(exploring)* |
+| **Backend, AI & Data** | `Flask`, `SQLAlchemy`, `Gunicorn`, `OpenAI SDK`, `SciPy`, `pandas`, `NumPy`, `REST APIs` |
+| **Databases & Cloud** | `PostgreSQL (RLS)`, `SQLite`, `Supabase`, `Docker`, `Fly.io`, `Render`, `Render Cron Jobs` |
+| **Security & DevSecOps** | `Argon2id`, `CSRF & Rate Limiting`, `CodeQL`, `Semgrep`, `Gitleaks`, `Trivy`, `pytest`, `GitHub Actions CI` |
 
 ---
 
@@ -125,10 +149,10 @@ I'm **Vandita Mamgain** (`@na-real`), a BTech Computer Science student focused o
 <!-- PROJECTS:START -->
 | Repository | Type | Primary Stack | Live / Reference | Last Updated |
 | :--- | :---: | :---: | :---: | :---: |
-| [**Caliber**](https://github.com/na-real/Caliber) | `Original` | `TypeScript` | — | `2026-12-20` |
+| [**flight-price-tracker**](https://github.com/na-real/flight-price-tracker) | `Original` | `Python` | [Live Demo](https://flight-price-tracker-30xk.onrender.com) | `2026-12-21` |
+| [**Caliber**](https://github.com/na-real/Caliber) | `Original` | `TypeScript` | — | `2026-12-21` |
 | [**na-real**](https://github.com/na-real/na-real) | `Original` | `Python` | — | `2026-12-20` |
 | [**nexora**](https://github.com/na-real/nexora) | `Original` | `Python` | [Live Demo](https://nexora-shimmering-voice-4094.fly.dev/) | `2026-12-15` |
-| [**flight-price-tracker**](https://github.com/na-real/flight-price-tracker) | `Original` | `Python` | [Live Demo](https://flight-price-tracker-30xk.onrender.com) | `2026-12-15` |
 | [**pre-commit-hooks-safety**](https://github.com/na-real/pre-commit-hooks-safety) | `OSS Fork` | `—` | — | `2026-12-12` |
 | [**sysguard**](https://github.com/na-real/sysguard) | `OSS Fork` | `—` | — | `2026-12-11` |
 | [**first-contributions**](https://github.com/na-real/first-contributions) | `OSS Fork` | `—` | [Live Demo](https://firstcontributions.github.io) | `2026-12-11` |
