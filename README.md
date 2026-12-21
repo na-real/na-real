@@ -149,8 +149,8 @@ I'm **Vandita Mamgain** (`@na-real`), a BTech Computer Science student focused o
 <!-- PROJECTS:START -->
 | Repository | Type | Primary Stack | Live / Reference | Last Updated |
 | :--- | :---: | :---: | :---: | :---: |
-| [**flight-price-tracker**](https://github.com/na-real/flight-price-tracker) | `Original` | `Python` | [Live Demo](https://flight-price-tracker-30xk.onrender.com) | `2026-12-21` |
 | [**na-real**](https://github.com/na-real/na-real) | `Original` | `Python` | — | `2026-12-21` |
+| [**flight-price-tracker**](https://github.com/na-real/flight-price-tracker) | `Original` | `Python` | [Live Demo](https://flight-price-tracker-30xk.onrender.com) | `2026-12-21` |
 | [**Caliber**](https://github.com/na-real/Caliber) | `Original` | `TypeScript` | — | `2026-12-21` |
 | [**nexora**](https://github.com/na-real/nexora) | `Original` | `Python` | [Live Demo](https://nexora-shimmering-voice-4094.fly.dev/) | `2026-12-15` |
 | [**pre-commit-hooks-safety**](https://github.com/na-real/pre-commit-hooks-safety) | `OSS Fork` | `—` | — | `2026-12-12` |
@@ -163,11 +163,11 @@ I'm **Vandita Mamgain** (`@na-real`), a BTech Computer Science student focused o
 ## ⚡ Recent GitHub Activity
 
 <!-- ACTIVITY:START -->
+- `2026-12-20` — Pushed **1 commit** to [na-real/flight-price-tracker](https://github.com/na-real/flight-price-tracker)
+- `2026-12-20` — Pushed **1 commit** to [na-real/Caliber](https://github.com/na-real/Caliber)
 - `2026-12-20` — Opened a pull request on [na-real/Caliber](https://github.com/na-real/Caliber)
 - `2026-12-14` — Pushed **1 commit** to [na-real/nexora](https://github.com/na-real/nexora)
 - `2026-12-14` — Pushed **1 commit** to [na-real/na-real](https://github.com/na-real/na-real)
-- `2026-12-14` — Pushed **1 commit** to [na-real/nexora](https://github.com/na-real/nexora)
-- `2026-12-14` — Pushed **1 commit** to [na-real/nexora](https://github.com/na-real/nexora)
 - `2026-12-14` — Pushed **1 commit** to [na-real/nexora](https://github.com/na-real/nexora)
 <!-- ACTIVITY:END -->
 
