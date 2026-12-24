@@ -164,12 +164,12 @@ I'm **Vandita Mamgain** (`@na-real`), a BTech Computer Science student focused o
 ## ⚡ Recent GitHub Activity
 
 <!-- ACTIVITY:START -->
+- `2026-12-23` — Pushed **1 commit** to [na-real/sentinel-ai](https://github.com/na-real/sentinel-ai)
 - `2026-12-22` — Pushed **1 commit** to [na-real/sentinel-ai](https://github.com/na-real/sentinel-ai)
 - `2026-12-22` — Created branch in [na-real/sentinel-ai](https://github.com/na-real/sentinel-ai)
 - `2026-12-22` — Created branch in [na-real/sentinel-ai](https://github.com/na-real/sentinel-ai)
 - `2026-12-23` — Merged a pull request on [na-real/sentinel-ai](https://github.com/na-real/sentinel-ai)
 - `2026-12-23` — Closed a pull request on [na-real/sentinel-ai](https://github.com/na-real/sentinel-ai)
-- `2026-12-23` — Opened a pull request on [na-real/sentinel-ai](https://github.com/na-real/sentinel-ai)
 <!-- ACTIVITY:END -->
 
 ---
