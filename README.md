@@ -149,7 +149,7 @@ I'm **Vandita Mamgain** (`@na-real`), a BTech Computer Science student focused o
 <!-- PROJECTS:START -->
 | Repository | Type | Primary Stack | Live / Reference | Last Updated |
 | :--- | :---: | :---: | :---: | :---: |
-| [**na-real**](https://github.com/na-real/na-real) | `Original` | `Python` | — | `2026-12-24` |
+| [**na-real**](https://github.com/na-real/na-real) | `Original` | `Python` | — | `2026-12-25` |
 | [**sentinel-ai**](https://github.com/na-real/sentinel-ai) | `Original` | `Python` | — | `2026-12-23` |
 | [**flight-price-tracker**](https://github.com/na-real/flight-price-tracker) | `Original` | `Python` | [Live Demo](https://flight-price-tracker-30xk.onrender.com) | `2026-12-22` |
 | [**Caliber**](https://github.com/na-real/Caliber) | `Original` | `TypeScript` | — | `2026-12-21` |
