@@ -12,6 +12,9 @@
 <a href="https://github.com/na-real?tab=repositories">
   <img src="https://img.shields.io/badge/Repositories-GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories" />
 </a>
+<a href="https://github.com/na-real/sentinel-ai">
+  <img src="https://img.shields.io/badge/Featured-Sentinel_AI-BE123C?style=for-the-badge&logo=python&logoColor=white" alt="Sentinel AI Security Engine" />
+</a>
 <a href="https://github.com/na-real/Caliber">
   <img src="https://img.shields.io/badge/Featured-Caliber_3D-1D4ED8?style=for-the-badge&logo=typescript&logoColor=white" alt="Caliber Workbench" />
 </a>
@@ -34,8 +37,8 @@
 I'm **Vandita Mamgain** (`@na-real`), a BTech Computer Science student focused on building **production-deployed web platforms, human-in-the-loop AI systems, and data-intensive analytics engineering**.
 
 - 🧠 **Engineering Philosophy:** Build systems with a verified source of truth, defense-in-depth security, deterministic fallbacks, and automated CI gates.
-- 🚀 **What I Ship:** Full-stack **Python (Flask)** and **TypeScript (React · Three.js)** applications backed by PostgreSQL, statistical pipelines, background cron jobs, and security-hardened CI/CD workflows.
-- 🌱 **Currently Exploring:** Distributed Systems, Cloud Architecture, PostgreSQL Row-Level Security (RLS), and AI Agent Reliability.
+- 🚀 **What I Ship:** Full-stack **Python (FastAPI · Flask)** and **TypeScript (React · Three.js)** applications, static-analysis & AppSec engines, PostgreSQL statistical pipelines, and security-hardened CI/CD workflows.
+- 🌱 **Currently Exploring:** AppSec Automation, Distributed Systems, PostgreSQL Row-Level Security (RLS), and AI Agent Reliability.
 
 ---
 
@@ -43,19 +46,37 @@ I'm **Vandita Mamgain** (`@na-real`), a BTech Computer Science student focused o
 
 <table>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <h3>🛡️ Sentinel AI — Static Analysis &amp; Security Review Engine</h3>
+      <p>
+        <em>Modular AppSec Engine with Fail-Closed API &amp; SARIF 2.1.0 Reporting.</em><br />
+        A security-first Python static analysis platform (<code>sec-review</code>) engineered around a <strong>Core Engine + Thin Adapters</strong> architecture (<code>ingest → parse → rules → report</code>).
+      </p>
+      <ul>
+        <li><strong>AST &amp; Secret Analysis:</strong> Parse-once Python AST layer with deterministic sink and secret detectors, safe file discovery, and untrusted-code boundary guards.</li>
+        <li><strong>Fail-Closed Thin Adapters:</strong> FastAPI service (<code>X-API-Key</code> fail-closed auth, <code>SEC_REVIEW_ALLOWED_ROOTS</code> traversal/symlink/junction guards, 1 MiB streaming body caps, sliding-window rate limits) + CLI with Text, JSON <code>1.0.0</code>, and <strong>SARIF 2.1.0</strong> outputs.</li>
+        <li><strong>Supply-Chain &amp; DevSecOps CI:</strong> Ruff + <code>pytest</code> matrix across Python <code>3.11</code>–<code>3.13</code> (Ubuntu &amp; Windows), plus Gitleaks, Bandit, <code>pip-audit</code>, CycloneDX SBOM, self-SARIF scans, and SHA-pinned GitHub Actions.</li>
+      </ul>
+      <p>
+        <code>Python 3.11+</code> · <code>FastAPI</code> · <code>Pydantic v2</code> · <code>Uvicorn</code> · <code>AST</code> · <code>SARIF 2.1.0</code> · <code>Pytest</code> · <code>DevSecOps CI</code>
+      </p>
+      <p>
+        <a href="https://github.com/na-real/sentinel-ai">📂 <strong>Source Code &amp; Security Docs</strong></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
       <h3>📊 Caliber — Marketing, Payments &amp; A/B Experimentation Workbench</h3>
       <p>
         <em>Rigorous Experimentation, Payment Intelligence &amp; 3D Visual Analytics.</em><br />
-        An end-to-end fintech analytics platform uniting a <strong>SciPy statistical inference engine</strong>, an interactive <strong>3D Three.js</strong> workbench, <strong>20 analytical SQL queries</strong> (SQLite + PostgreSQL 16 DDL/RLS), a hardened <strong>Flask REST API</strong>, and automated weekly executive digests.
+        An end-to-end fintech analytics platform uniting a <strong>SciPy statistical inference engine</strong>, an interactive <strong>3D Three.js</strong> workbench, <strong>20 analytical SQL queries</strong> (SQLite + PostgreSQL DDL), a hardened <strong>Flask REST API</strong>, and automated weekly executive digests.
       </p>
       <ul>
-        <li><strong>Statistical &amp; Payment Rigor:</strong> Two-proportion z-tests, Wilson score 95% CIs, Welch's t-tests, Benjamini-Hochberg FDR, Sample Ratio Mismatch (SRM) &amp; Simpson's Paradox audits, plus transaction-level payment retry &amp; failure recovery analytics.</li>
-        <li><strong>Interactive 3D Workbench &amp; BI:</strong> React + TypeScript + Three.js architectural stage (Experiment Towers, 3D Conversion Funnel, Lift Terrain), live SQL Explorer, Power Lab, Budget Simulator, and Tableau/Power BI star-schema exports.</li>
-        <li><strong>DevSecOps &amp; Database Security:</strong> Security regression suite, PostgreSQL 16 multi-tenant RLS integration tests, and automated CI gates running <strong>CodeQL, Semgrep, Gitleaks, Trivy, <code>pip-audit</code>, and <code>npm audit</code></strong>.</li>
+        <li><strong>Statistical &amp; Payment Rigor:</strong> Two-proportion z-tests, Wilson score 95% CIs, Welch's t-tests, Benjamini-Hochberg FDR, Sample Ratio Mismatch (SRM) &amp; Simpson's Paradox audits, plus payment retry &amp; failure recovery analytics.</li>
+        <li><strong>Interactive 3D Workbench &amp; BI:</strong> React + TypeScript + Three.js architectural stage (Experiment Towers, 3D Conversion Funnel, Lift Terrain), live SQL Explorer, Power Lab, and Tableau/Power BI star-schema exports.</li>
+        <li><strong>API Hardening &amp; Verification:</strong> Minimal health contract, CORS allowlist, security headers &amp; CSP, bounded pagination, read-only SQLite URI access, and <code>pytest</code> security regression coverage.</li>
       </ul>
       <p>
-        <code>TypeScript</code> · <code>React</code> · <code>Three.js</code> · <code>Python</code> · <code>SciPy</code> · <code>Flask</code> · <code>PostgreSQL 16</code> · <code>DevSecOps CI</code>
+        <code>TypeScript</code> · <code>React</code> · <code>Three.js</code> · <code>Python</code> · <code>SciPy</code> · <code>Flask</code> · <code>PostgreSQL</code> · <code>SQL</code>
       </p>
       <p>
         <a href="https://github.com/na-real/Caliber">📂 <strong>Source Code &amp; Architecture</strong></a>
@@ -122,9 +143,9 @@ I'm **Vandita Mamgain** (`@na-real`), a BTech Computer Science student focused o
 | :--- | :--- |
 | **Languages** | `Python`, `TypeScript`, `JavaScript`, `SQL`, `C++`, `Java` |
 | **Frontend & 3D** | `React`, `Vite`, `Three.js`, `WebGL`, `Tailwind CSS`, `HTML5 / CSS3`, `Next.js` *(exploring)* |
-| **Backend, AI & Data** | `Flask`, `SQLAlchemy`, `Gunicorn`, `OpenAI SDK`, `SciPy`, `pandas`, `NumPy`, `REST APIs` |
+| **Backend, AI & Data** | `FastAPI`, `Flask`, `Pydantic v2`, `SQLAlchemy`, `Gunicorn`, `OpenAI SDK`, `SciPy`, `pandas`, `NumPy`, `REST APIs` |
 | **Databases & Cloud** | `PostgreSQL (RLS)`, `SQLite`, `Supabase`, `Docker`, `Fly.io`, `Render`, `Render Cron Jobs` |
-| **Security & DevSecOps** | `Argon2id`, `CSRF & Rate Limiting`, `CodeQL`, `Semgrep`, `Gitleaks`, `Trivy`, `pytest`, `GitHub Actions CI` |
+| **Security & DevSecOps** | `Argon2id`, `Fail-Closed Auth`, `SARIF 2.1.0`, `CSRF & Rate Limiting`, `Bandit`, `Semgrep`, `Gitleaks`, `pip-audit`, `CycloneDX SBOM`, `pytest`, `GitHub Actions CI` |
 
 ---
 
@@ -176,8 +197,8 @@ I'm **Vandita Mamgain** (`@na-real`), a BTech Computer Science student focused o
 
 ## 🤝 Open Source & Collaboration
 
-- Exploring and contributing to developer tooling & system utilities (`sysguard`, `pre-commit-hooks-safety`, `first-contributions`).
-- Open to **Software Engineering & AI Engineering internships**, full-stack collaborations, and open-source projects.
+- Contributed `uv.lock` dependency-scanning support to [`Lucas-C/pre-commit-hooks-safety`](https://github.com/Lucas-C/pre-commit-hooks-safety/pull/70) (PR #70) and exploring Linux health/security tooling ([`sysguard`](https://github.com/na-real/sysguard)).
+- Open to **Software Engineering, AppSec, and AI Engineering internships**, full-stack collaborations, and open-source projects.
 
 <div align="center">
 
