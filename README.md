@@ -170,7 +170,7 @@ I'm **Vandita Mamgain** (`@na-real`), a BTech Computer Science student focused o
 <!-- PROJECTS:START -->
 | Repository | Type | Primary Stack | Live / Reference | Last Updated |
 | :--- | :---: | :---: | :---: | :---: |
-| [**na-real**](https://github.com/na-real/na-real) | `Original` | `Python` | — | `2026-12-31` |
+| [**na-real**](https://github.com/na-real/na-real) | `Original` | `Python` | — | `2027-01-01` |
 | [**web3d-studio**](https://github.com/na-real/web3d-studio) | `Original` | `JavaScript` | — | `2026-12-31` |
 | [**sentinel-ai**](https://github.com/na-real/sentinel-ai) | `Original` | `Python` | — | `2026-12-23` |
 | [**flight-price-tracker**](https://github.com/na-real/flight-price-tracker) | `Original` | `Python` | [Live Demo](https://flight-price-tracker-30xk.onrender.com) | `2026-12-22` |
@@ -186,12 +186,12 @@ I'm **Vandita Mamgain** (`@na-real`), a BTech Computer Science student focused o
 ## ⚡ Recent GitHub Activity
 
 <!-- ACTIVITY:START -->
+- `2026-12-31` — Pushed **1 commit** to [na-real/web3d-studio](https://github.com/na-real/web3d-studio)
 - `2026-12-30` — Pushed **1 commit** to [na-real/web3d-studio](https://github.com/na-real/web3d-studio)
 - `2026-12-30` — Created branch in [na-real/web3d-studio](https://github.com/na-real/web3d-studio)
 - `2026-12-30` — Pushed **1 commit** to [na-real/na-real](https://github.com/na-real/na-real)
 - `2026-12-23` — Pushed **1 commit** to [na-real/sentinel-ai](https://github.com/na-real/sentinel-ai)
 - `2026-12-22` — Pushed **1 commit** to [na-real/sentinel-ai](https://github.com/na-real/sentinel-ai)
-- `2026-12-22` — Created branch in [na-real/sentinel-ai](https://github.com/na-real/sentinel-ai)
 <!-- ACTIVITY:END -->
 
 ---
